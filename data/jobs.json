@@ -640,27 +640,6 @@
       "report": "reports/021-startale-2026-07-13.md"
     },
     {
-      "dateAdded": "2026-07-11",
-      "source": "career-ops scan (Greenhouse)",
-      "elig": "",
-      "deadline": "",
-      "hide": false,
-      "preparation": null,
-      "application": null,
-      "num": 138,
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7774179003",
-      "fitScore": "3.0",
-      "decision": "saved",
-      "why": "APAC • Best location BUT JD is blank template — monitor",
-      "role": "Senior/Staff SWE, Liquidity Platform (APAC)",
-      "company": {
-        "company": "OKX"
-      },
-      "notes": "Live but unfinished JD (placeholder template, no reqs). Likely trading-backend, uncertain fit. Monitor / ask recruiter. Report 013.",
-      "appNum": 13,
-      "report": "reports/013-okx-2026-07-11.md"
-    },
-    {
       "num": 141,
       "dateAdded": "2026-07-11",
       "url": "https://jobs.ashbyhq.com/imagineart/be92b6af-3442-4a9e-b26e-7760882664d0",
